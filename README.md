@@ -44,7 +44,7 @@ sequenceDiagram
     
     User->>App: Tekan FAB "Rute ke Wisata"
     App->>App: Set State Memuat Rute (Loading)
-    App->>OSRM: GET /route/v1/driving/coord1;coord2
+    App->>OSRM: GET /route/v1/driving/coord1,coord2
     OSRM-->>App: Respon JSON (Koordinat GeoJSON, Jarak, Durasi)
     App->>App: Parsing Koordinat & Gambar Polyline
     App->>App: Fit Bounds Kamera & Tambahkan Marker Baru
@@ -69,3 +69,6 @@ Langkah-langkah untuk mengunduh dan menjalankan proyek ini:
    ```bash
    flutter run
    ```
+
+
+<img width="406" height="788" alt="image" src="https://github.com/user-attachments/assets/c5b780e0-a8b7-4f49-8a9f-9070a7cd7f62" />
